@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<!-- saved from url=(0052)https://frame-dine-homs.secretbraid131.chatgpt.site/ -->
+<html dir="rtl" lang="ar"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Frame &amp; Dine | قائمة الطعام</title>
+<meta content="تصفّح قائمة المطعم والسينما وباقات السهرة والطلاب في فريم آند داين." name="description"/>
+<meta content="#11090b" name="theme-color"/>
+<meta content="noindex" name="robots"/>
+<link href="logo.webp" rel="icon"/><link as="image" href="Main.webp" rel="preload"/>
+<link href="book.css" rel="stylesheet"/>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="full" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5M20 15v5h-5"></path></symbol>
+<symbol id="exit" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"></path></symbol>
+<symbol id="glass" viewBox="0 0 24 24"><circle cx="10.4" cy="10.4" r="7.4"></circle><path d="M16 16l5 5M7 10.4h6.8M10.4 7v6.8"></path></symbol>
+<symbol id="left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"></path></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"></path></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"></path></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"></path></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"></path></symbol>
+</svg>
+<header>
+<button aria-label="الغلاف" class="brand" data-go="0"><span class="mark"><img alt="" src="logo.webp"/></span>FRAME <i>&amp;</i> DINE</button>
+<nav aria-label="أقسام القائمة">
+<button aria-current="page" data-go="1">المطعم</button><button data-go="2">السينما</button><button data-go="3">باقات السهرة</button><button data-go="4">باقات الطلاب</button>
+</nav>
+<div class="tools">
+<button aria-label="تكبير القائمة" id="zoom" title="تكبير القائمة"><svg><use href="#glass"></use></svg></button>
+<button aria-label="ملء الشاشة" id="fullscreen" title="ملء الشاشة"><svg><use href="#full"></use></svg></button>
+</div>
+</header>
+<main aria-label="كتاب قائمة الطعام" id="stage">
+<div id="book" style="width: 744px; height: 563px; perspective: 1748.4px;"><div id="binding"></div><div id="sheets"></div></div>
+</main>
+<footer>
+<button aria-label="السابق" class="turn" disabled="" id="prev"><svg><use href="#right"></use></svg></button>
+<div id="progress"><span aria-live="polite" id="where" role="status">قائمة المطعم</span><div id="dots"><button aria-current="page" aria-label="الغلاف و قائمة المطعم" data-go="1"></button><button aria-label="قائمة السينما و باقات السهرة" data-go="2"></button><button aria-label="باقات الطلاب و الفهرس" data-go="4"></button></div></div>
+<button aria-label="التالي" class="turn" id="next"><svg><use href="#left"></use></svg></button>
+</footer>
+<dialog aria-label="قراءة مكبّرة" id="reader">
+<div id="large"><img alt="" draggable="false" id="photo"/></div>
+<div class="zoomtools"><button aria-label="إغلاق" id="hide"><svg><use href="#close"></use></svg></button>
+<b id="which"></b><button aria-label="تصغير" id="out"><svg><use href="#minus"></use></svg></button><button aria-label="ملاءمة الصفحة" id="ratio" title="ملاءمة الصفحة"></button><button aria-label="تكبير" id="in"><svg><use href="#plus"></use></svg></button></div>
+</dialog>
+<template id="cover"><div class="foil">
+<div class="frame"><i></i><i></i><i></i><i></i></div>
+<div class="emblem"><div class="fan"></div><img alt="Frame &amp; Dine" draggable="false" src="logo.webp"/></div>
+<div class="caption"><div class="flourish"></div><h1>قائمة الطعام</h1><small>THE MENU</small></div>
+<div class="decoration">✦</div>
+</div></template>
+<noscript><a href="Main.webp">المطعم</a> · <a href="Cinema.webp">السينما</a> · <a href="Evening.webp">باقات السهرة</a> · <a href="Student.webp">باقات الطلاب</a></noscript>
+<script src="book.js"></script>
+
+</body></html>
